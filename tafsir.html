@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al-Ameen Academy - Learn, Believe, Achieve</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#F8F9FF;color:#222}
+header{background:#063B2A;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header b{font-size:20px} header b span{color:#F5B301}
+.btn{background:#F5B301;color:#063B2A;padding:13px 22px;border:none;border-radius:30px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block;font-size:15px}
+.hero{background:linear-gradient(135deg,#063B2A,#0B6B4A);color:#fff;padding:35px 20px;text-align:center}
+.hero img.logo{width:200px;height:200px;object-fit:cover;border-radius:20px;border:4px solid #F5B301;background:#fff}
+.hero img.owner{width:130px;height:130px;border-radius:50%;object-fit:cover;border:4px solid #F5B301;margin:15px auto;display:block;background:#fff}
+.hero h1{font-size:32px;line-height:1.2;margin-top:10px}
+.hero h1 span{color:#F5B301}
+.hero p{margin:12px 0;opacity:.92}
+.section{padding:25px 18px;max-width:900px;margin:auto}
+.card{background:#fff;border-radius:16px;padding:20px;margin-bottom:18px;box-shadow:0 4px 15px rgba(0,0,0,.08)}
+.card img{width:100%;border-radius:12px;margin-bottom:12px}
+.card h3{color:#063B2A;margin-bottom:8px;font-size:20px}
+.card p{font-size:14px;line-height:1.6;color:#555}
+.divided{background:#E6F4EE;padding:10px;border-radius:10px;margin-top:10px;font-weight:bold;color:#063B2A}
+.price{color:#0B6B4A;font-weight:bold;margin:10px 0;font-size:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.hero h1{font-size:26px}}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:10px;font-size:15px}
+form{background:#fff;padding:20px;border-radius:16px;box-shadow:0 4px 15px rgba(0,0,0,.1)}
+label{font-weight:bold;font-size:14px}
+footer{background:#063B2A;color:#fff;text-align:center;padding:22px;font-size:13px;line-height:1.7}
+.whats{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none}
+</style>
+</head>
+<body>
+<header><b>AL-AMEEN <span>ACADEMY</span></b><a href="#register" class="btn" style="padding:9px 16px">Register Now</a></header>
+
+<div class="hero">
+<img class="logo" src="logo1.jpg" alt="Al-Ameen Academy Logo">
+<img class="owner" src="CEO1.jpg" alt="Director Al-Ameen Academy">
+<h1>Learn. <span>Believe.</span><br>Achieve.</h1>
+<p><b>Director & Founder - Al-Ameen Academy</b></p>
+<p>Qur'an • Tajweed • Arabic • Hadith • Fiqh • Aqeedah • Seerah • Tafsir</p>
+<p>⭐ Quality Islamic Teaching • Affordable Fees • Trusted Academy</p>
+<a href="#register" class="btn">Register Now →</a><br><br>
+<a href="https://wa.me/2349062118127" class="btn" style="background:#25D366;color:#fff">💬 Chat on WhatsApp</a>
+</div>
+
+<div class="section">
+<h2 style="text-align:center;color:#063B2A">Our Courses - ₦5,000 Each</h2>
+<p style="text-align:center;color:#666;font-size:14px;margin:8px 0 20px">All payments are in Nigerian Naira (NGN) only</p>
+
+<div class="card"><img src="quran1.jpg"><h3>📖 1. Qur'an Memorization (Hifz)</h3><p>Memorize the Holy Qur'an step by step with daily revision for children and adults.</p><p class="divided">The class is divided into two: Hausa / English</p><p class="price">₦5,000 NGN</p><button class="btn" onclick="pick('Quran Memorization - Hifz')">Choose This →</button></div>
+
+<div class="card"><img src="tajweed.jpg"><h3>🎙️ 2. Tajweed - Qur'an Recitation</h3><p>Learn how to read the Qur'an correctly with proper Tajweed rules and pronunciation.</p><p class="divided">The class is divided into two: Hausa / English</p><p class="price">₦5,000 NGN</p><button class="btn" onclick="pick('Tajweed - Quran Recitation')">Choose This →</button></div>
+
+<div class="card"><img src="arabic.jpg"><h3>🕌 3. Arabic Language</h3><p>Learn Arabic reading, writing, speaking and grammar from beginner to advanced.</p><p class="divided">The class is divided into two: Hausa / English</p><p class="price">₦5,000 NGN</p><button class="btn" onclick="pick('Arabic Language')">Choose This →</button></div>
+
+<div class="card"><img src="hadith.jpg"><h3>📚 4. Hadith Studies</h3><p>Learn the sayings and actions of Prophet Muhammad ﷺ from Sahih books with explanation.</p><p class="divided">The class is divided into two: Hausa / English</p><p class="price">₦5,000 NGN</p><button class="btn" onclick="pick('Hadith Studies')">Choose This →</button></div>
+
+<div class="card"><img src="fiqh.jpg"><h3>⚖️ 5. Fiqh - Islamic Jurisprudence</h3><p>Learn Salah, Zakat, Fasting, Hajj and daily Islamic rulings in a simple way.</p><p class="divided">The class is divided into two: Hausa / English</p><p class="price">₦5,000 NGN</p><button class="btn" onclick="pick('Fiqh - Islamic Jurisprudence')">Choose This →</button></div>
+
+<div class="card"><img src="aqeedah.jpg"><h3>☪️ 6. Aqeedah & Tawheed</h3><p>Learn correct Islamic belief, Tawheed, and the pillars of Iman.</p><p class="divided">The class is divided into two: Hausa / English</p><p class="price">₦5,000 NGN</p><button class="btn" onclick="pick('Aqeedah and Tawheed')">Choose This →</button></div>
+
+<div class="card"><img src="seerah.jpg"><h3>🌙 7. Seerah - Life of the Prophet ﷺ</h3><p>Learn the beautiful life story of Prophet Muhammad ﷺ and his companions.</p><p class="divided">The class is divided into two: Hausa / English</p><p class="price">₦5,000 NGN</p><button class="btn" onclick="pick('Seerah - Life of the Prophet')">Choose This →</button></div>
+
+<div class="card"><img src="quran.jpg"><h3>📖 8. Tafsir - Qur'an Explanation</h3><p>Understand the meaning and explanation of the verses of the Holy Qur'an.</p><p class="divided">The class is divided into two: Hausa / English</p><p class="price">₦5,000 NGN</p><button class="btn" onclick="pick('Tafsir - Quran Explanation')">Choose This →</button></div>
+
+<div class="card"><img src="children.jpg"><h3>👦 9. Islamic Studies for Children</h3><p>Qur'an, Dua, Adhkar, good manners and basic Islam for children in a fun way.</p><p class="divided">The class is divided into two: Hausa / English</p><p class="price">₦5,000 NGN</p><button class="btn" onclick="pick('Islamic Studies for Children')">Choose This →</button></div>
+
+<h2 style="text-align:center;color:#063B2A;margin:20px 0">Why Choose Us?</h2>
+<div class="grid">
+<div class="card"><b>👨‍🏫 Good Teachers</b><p>Patient and experienced teachers.</p></div>
+<div class="card"><b>💎 Quality Teaching</b><p>Easy and clear teaching method.</p></div>
+<div class="card"><b>💰 Affordable Fees</b><p>Fees for everyone.</p></div>
+<div class="card"><b>📜 Certificate</b><p>Certificate after completing the course.</p></div>
+</div>
+
+<h2 id="register" style="text-align:center;color:#063B2A;margin:25px 0">Fill Your Details</h2>
+<form onsubmit="payNow(event)">
+<label>Your Full Name *</label><input id="name" required placeholder="Example: Musa Ibrahim">
+<label>Your Email *</label><input id="email" type="email" required placeholder="Example: musa@gmail.com">
+<label>Your WhatsApp Number *</label><input id="phone" required placeholder="080...">
+<label>Which course do you want? *</label>
+<select id="course"><option>Quran Memorization - Hifz</option><option>Tajweed - Quran Recitation</option><option>Arabic Language</option><option>Hadith Studies</option><option>Fiqh - Islamic Jurisprudence</option><option>Aqeedah and Tawheed</option><option>Seerah - Life of the Prophet</option><option>Tafsir - Quran Explanation</option><option>Islamic Studies for Children</option><option>Other Course</option></select>
+<label>Choose Your Class Language *</label>
+<select id="language"><option>Hausa Class</option><option>English Class</option></select>
+<label>Age / Class</label><input id="age" placeholder="Example: 15 years / SS1">
+<label>How do you want to learn?</label>
+<select id="mode"><option>Physical Class</option><option>Online Class</option><option>Both</option></select>
+<label>Any message for us?</label>
+<textarea id="details" rows="4" placeholder="Example: I want to start this week"></textarea>
+<button id="payBtn" class="btn" style="width:100%;font-size:17px">PAY ₦5,000 NGN ONLY →</button>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:10px">Secure payment by Paystack in Nigerian Naira (NGN) only. After successful payment, WhatsApp will open with your details.</p>
+</form>
+</div>
+
+<footer><b style="font-size:16px">AL-AMEEN ACADEMY</b><br>WhatsApp: +234 906 211 8127<br>Qur'an | Tajweed | Arabic | Hadith | Fiqh | Aqeedah | Seerah | Tafsir<br>© 2026 Al-Ameen Academy - All Rights Reserved</footer>
+<a class="whats" href="https://wa.me/2349062118127" target="_blank">💬</a>
+
+<script src="https://js.paystack.co/v2/inline.js"></script>
+<script>
+const PRICE_NGN = 5000;
+const CURRENCY = 'NGN';
+
+function pick(s){document.getElementById('course').value=s;document.getElementById('register').scrollIntoView({behavior:'smooth'});}
+
+function payNow(e){
+  e.preventDefault();
+  if(typeof PaystackPop==="undefined"){
+    alert("Paystack bai load ba. Ka kunna internet, ka bude file din a Chrome, ba a TrebEdit ba, sannan ka sake gwadawa.");
+    return;
+  }
+  const name=document.getElementById('name').value.trim();
+  const email=document.getElementById('email').value.trim();
+  const phone=document.getElementById('phone').value.trim();
+  const course=document.getElementById('course').value;
+  const language=document.getElementById('language').value;
+  const age=document.getElementById('age').value.trim();
+  const mode=document.getElementById('mode').value;
+  const details=document.getElementById('details').value.trim();
+  const btn=document.getElementById('payBtn');
+  btn.disabled=true; btn.textContent='Please wait...';
+
+  const popup=new PaystackPop();
+  popup.newTransaction({
+    key:'pk_live_fe582ea3f75f5a6c9d0a6f321012e925ffd25595',
+    email:email,
+    amount:PRICE_NGN*100,
+    currency:CURRENCY,
+    channels:['card','bank','ussd','bank_transfer'],
+    reference:'ALAMEEN_'+Date.now(),
+    metadata:{custom_fields:[
+      {display_name:'Full Name',variable_name:'full_name',value:name},
+      {display_name:'Phone',variable_name:'phone',value:phone},
+      {display_name:'Course',variable_name:'course',value:course},
+      {display_name:'Class Language',variable_name:'language',value:language},
+      {display_name:'Amount',variable_name:'amount',value:'5000 NGN'}
+    ]},
+    onSuccess:function(transaction){
+      btn.disabled=false; btn.textContent='PAY ₦5,000 NGN ONLY →';
+      let msg="Assalamu Alaikum AL-AMEEN ACADEMY!%0A%0A"+
+      "I have PAID ₦5,000 NGN SUCCESSFULLY ✅%0A"+
+      "Payment Reference: "+transaction.reference+"%0A%0A"+
+      "My Name: "+encodeURIComponent(name)+"%0A"+
+      "My Email: "+encodeURIComponent(email)+"%0A"+
+      "My WhatsApp: "+encodeURIComponent(phone)+"%0A"+
+      "Course I Want: "+encodeURIComponent(course)+"%0A"+
+      "Class Language: "+encodeURIComponent(language)+"%0A"+
+      "Age / Class: "+encodeURIComponent(age)+"%0A"+
+      "Learning Mode: "+encodeURIComponent(mode)+"%0A"+
+      "Message: "+encodeURIComponent(details);
+      window.open("https://wa.me/2349062118127?text="+msg,"_blank");
+    },
+    onCancel:function(){
+      btn.disabled=false; btn.textContent='PAY ₦5,000 NGN ONLY →';
+      alert("Payment cancelled. You have not paid yet.");
+    },
+    onError:function(){
+      btn.disabled=false; btn.textContent='PAY ₦5,000 NGN ONLY →';
+      alert("Payment error. Please try again.");
+    }
+  });
+}
+</script>
+</body>
+</html>
